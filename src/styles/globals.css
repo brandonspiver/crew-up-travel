@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --color-gold:#B8A47C;
+  --color-gold-light:#D4C9A8;
+  --color-gold-dark:#8B7B54;
+  --color-charcoal:#3D3D3D;
+  --color-cream:#F8F6F0;
+  --color-border:#E5E2DA;
+  --color-text:#3D3D3D;
+  --color-text-light:#6B6B6B;
+}
+
+html, body{
+  background: var(--color-cream);
+  color: var(--color-text);
+  font-family: Lato, system-ui, sans-serif;
+}
+
+.pretitle{
+  font-family: Lato, system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.section-padding{
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+@media (min-width: 768px){
+  .section-padding{ padding-top: 7rem; padding-bottom: 7rem; }
+}
+@media (min-width: 1024px){
+  .section-padding{ padding-top: 8rem; padding-bottom: 8rem; }
+}
+
+.container-custom{
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 72rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+@media (min-width: 640px){
+  .container-custom{ padding-left: 1.5rem; padding-right: 1.5rem; }
+}
+@media (min-width: 1024px){
+  .container-custom{ padding-left: 2rem; padding-right: 2rem; }
+}
+
+.divider-center{
+  margin-left:auto;
+  margin-right:auto;
+  height: 1px;
+  width: 5rem;
+  background: var(--color-gold);
+}
+
+.glass-effect{
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
